@@ -1,0 +1,6 @@
+[package]
+name = "coa-final-project_ait-cherif_m-hand-iot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
